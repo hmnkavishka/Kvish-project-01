@@ -1,2 +1,2 @@
 # Kvish-project-01
-portfolio web
+Kvish Studio Business Page
